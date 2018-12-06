@@ -1,0 +1,1 @@
+`TotalVentaIva = Factura[TotalVentaNeto]+Factura[Iva]`
