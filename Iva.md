@@ -1,0 +1,1 @@
+`Iva = Factura[TotalVentaNeto]*0,19 `
