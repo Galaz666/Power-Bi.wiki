@@ -1,1 +1,1 @@
-Calendario = CALENDAR(DATE(YEAR(MIN(Factura [Fecha]));1;1);DATE(YEAR(MAX(Factura[Fecha]));12;31))
+`Calendario = CALENDAR(DATE(YEAR(MIN(Factura [Fecha]));1;1);DATE(YEAR(MAX(Factura[Fecha]));12;31))`
