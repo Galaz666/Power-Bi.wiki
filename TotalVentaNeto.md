@@ -1,0 +1,1 @@
+TotalVentaNeto = Factura[Cantidad]* RELATED(Modelo[PrecioNeto])
