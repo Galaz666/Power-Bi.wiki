@@ -1,0 +1,1 @@
+GanaciaVenta = Factura[TotalVentaNeto]-Factura[VentaTotalBruto]
